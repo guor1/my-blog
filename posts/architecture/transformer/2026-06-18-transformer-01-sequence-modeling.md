@@ -1,12 +1,3 @@
----
-title: "序列建模到底难在哪 / Why Sequence Modeling Is Hard"
-date: 2026-06-18
-category: architecture
-tags: [deep-learning, nlp, sequence-modeling]
-lang: zh
-summary: "什么是序列、什么是上下文依赖，以及为什么「按顺序理解一串东西」对机器来说出奇地难。一篇不碰任何模型、只讲清问题本身的入门文。"
----
-
 # 序列建模到底难在哪
 
 很多机器学习问题，输入是一张图、一行表格、一组特征——彼此独立，先后无所谓。但还有一大类问题不是这样：输入是一**串**有先后顺序的东西，顺序一变，含义就变。这类问题统称**序列建模（Sequence Modeling）**，而它出奇地难。
@@ -65,15 +56,7 @@ summary: "什么是序列、什么是上下文依赖，以及为什么「按顺�
 
 打个比方：让 100 个人排成一队传话，第 1 个人说的话传到第 100 个人那里，多半已经面目全非。一个序列模型如果是这种「传话游戏」式的结构，处理长序列时就会力不从心：
 
-```mermaid
-flowchart LR
-    A["词 1<br/>信息满格"] --> B["词 2"] --> C["…"] --> D["词 99"] --> E["词 100<br/>所剩无几"]
-    style A fill:#2e7d32,color:#fff
-    style B fill:#66bb6a,color:#fff
-    style C fill:#bdbdbd,color:#000
-    style D fill:#ef9a9a,color:#000
-    style E fill:#c62828,color:#fff
-```
+![信息沿传话链逐站衰减](assets/01-chain-decay.png)
 
 信息只能沿着这条链一站一站往后传，越往后，词 1 的影响就越淡。要让词 100 还能「记得」词 1，这条链就不能太长——可现实里的句子、文章，偏偏经常很长。
 
