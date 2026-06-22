@@ -70,7 +70,7 @@
 | # | 标题 | slug | 读完能回答 |
 |---|------|------|-----------|
 | 6 | 向量、矩阵与点积 | `transformer-06-dot-product` | 为什么点积可以表示相似度 |
-| 7 | Softmax、概率分布与温度 | `transformer-07-softmax` | 注意力权重是怎么算出来的 |
+| 7 | Softmax 与概率分布 | `transformer-07-softmax` | 注意力权重是怎么算出来的 |
 | 8 | 分词 Tokenization | `transformer-08-tokenization` | 文本如何变成 token(BPE/WordPiece) |
 | 9 | 词嵌入 Embedding | `transformer-09-embedding` | 从 one-hot 到稠密向量空间的意义 |
 
@@ -143,7 +143,7 @@
 文件命名遵循仓库规则:`YYYY-MM-DD-<slug>.md`,放在本目录下。
 
 - [x] 01–05 模块一 · 动机　（✅ 01 序列建模难在哪 / ✅ 02 RNN 瓶颈 / ✅ 03 Seq2Seq / ✅ 04 注意力诞生 / ✅ 05 论文导读·全局蓝图）
-- [ ] 06–09 模块二 · 预备　（✅ 06 向量矩阵点积）
+- [ ] 06–09 模块二 · 预备　（✅ 06 向量矩阵点积 / ✅ 07 Softmax）
 - [ ] 10–14 模块三 · 自注意力核心
 - [ ] 15–19 模块四 · 配件
 - [ ] 20–24 模块五 · 完整架构
